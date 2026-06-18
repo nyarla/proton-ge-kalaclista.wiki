@@ -1,30 +1,29 @@
-## GE-Proton10-32-kalaclista
+## GE-Proton10-33-kalaclista
 
-> My personal fork of GE-Proton with rtsp and selfie exrepssion support for VRChat.
+> My personal fork for VRChat with RTSP and selfie expression support.
 
 ### What's that
 
-This fork is made to improvement of VRChat experience for my personal environment,
-and this is based on these GE-Protons:
+This fork makes improvements to the VRChat experience and is based on the following forks:
 
-- https://github.com/GloriousEggroll/proton-ge-custom - the orignal code of this fork
-- https://github.com/SpookySkeletons/proton-ge-rtsp - for the support to rtsp
-- https://github.com/LilFishyChan/proton-ge-custom - for the support to selfie expression on VRChat
+- https://github.com/GloriousEggroll/proton-ge-custom - The original code of this fork
+- https://github.com/SpookySkeletons/proton-ge-rtsp - for RTSP support
+- https://github.com/LilFishyChan/proton-ge-custom - for VRChat's selfie expression support
 
-I confirm that works to selfie expression on VRChat, but doesn't confirm rtsp works yet.
+I confirm that the selfie expression is working, but RTSP is not.
 
-I cannot found to the testing video for rtsp, but if I found that, I'll test it.
+I haven't found an RTSP source yet; if I find one, I'll test it.
 
 ## Contribute
 
-This fork is only mixing patches from above repositories, and I don't have any skils for more improvment of the features.
+This fork is just a remix of the forks above, and I don't have the skills to make further improvements.
 
-If you found bugs or issues, please contribute to the original repository by using original dist.
+If you find any bugs or issues, please report them to upstream.
 
 ### License
 
-All source code of my modification on this repository, that inherits original source code licenses.
+All my modifications are under the upstream code licenses.
 
 ### Repository Owner
 
-Naoki OKAMURA aka nyarla or kalaclista <me@nyarla.jp>
+Naoki OKAMURA a.k.a nyarla / kalaclista <me@nyarla.jp>
